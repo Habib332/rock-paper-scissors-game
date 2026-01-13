@@ -1,0 +1,24 @@
+h1{
+    background-color: blue;
+    text-decoration-color: blanchedalmond;
+    text-align: center;
+}
+
+
+.game-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px; 
+}
+
+.choice {
+    width: 100px; 
+    height: 100px; 
+    object-fit: cover; 
+    cursor: pointer; 
+    transition: transform 0.2s ease-in-out; 
+}
+
+.choice:hover {
+    transform: scale(1.1);
+}
